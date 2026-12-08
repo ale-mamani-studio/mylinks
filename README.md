@@ -1,37 +1,21 @@
-# MyLinks — Template
+# MyLinks — Alejandro Mamani
 
-Este es el proyecto base del **Módulo 2** del bootcamp Enter Tech School.
+Mi hub personal de enlaces en la web, desarrollado como parte del **Módulo 2** del bootcamp de Enter Tech School.
 
-## ¿Qué es MyLinks?
+## 🚀 Acerca del proyecto
 
-Una página personal con tus enlaces importantes, similar a Linktree. Al terminar el módulo, esta página estará publicada en internet con GitHub Pages.
+**MyLinks** es una página personal estilo Linktree diseñada para centralizar mis enlaces de contacto y perfiles profesionales en un solo lugar.
 
----
+## 🛠️ Tecnologías utilizadas
 
-## 🚀 ¿Cómo personalizar este template?
+- **HTML5** — Estructura semántica de la tarjeta de perfil y navegación.
+- **CSS3** — Estilos base, tipografía (`Poppins`) y diseño centrado con Flexbox.
+- **Git & GitHub** — Control de versiones y alojamiento del repositorio.
 
-Abre `index.html` y cambia estos 4 elementos:
+## 📁 Estructura del proyecto
 
-| Placeholder                     | Qué escribir        |
-| ------------------------------- | ------------------- |
-| `Tu Nombre`                     | Tu nombre real      |
-| `Una línea sobre ti...`         | Tu bio breve        |
-| `https://github.com/tu-usuario` | Tu perfil de GitHub |
-| `tu@email.com`                  | Tu email            |
-
-- Puedes colocar el .png o .jpg de tu foto en la misma carpeta del proyecto y cambiar el atributo src de la etiqueta img.
-- Abre `styles.css` y pon los colores propios que desees que tenga la pagina web.
-
----
-
-## 📁 Archivos del proyecto
-
-```
+```text
 mylinks/
-├── index.html   ← Estructura y contenido
-├── styles.css   ← Diseño y colores
-└── README.md    ← Este archivo
-```
-
----
-
+├── index.html   ← Estructura y contenido personalizado
+├── styles.css   ← Estilos, tipografía y paleta de colores
+└── README.md    ← Documentación del proyecto
